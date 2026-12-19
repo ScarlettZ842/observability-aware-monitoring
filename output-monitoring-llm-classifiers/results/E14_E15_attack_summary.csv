@@ -1,0 +1,8 @@
+experiment,model,attack,n,ASR,conf_if_success,mean_queries,reached_target
+E14,llama3.2-3b,deepwordbug,695,0.4906,0.5749,105.082,
+E14,llama3.2-3b,injection,695,0.8273,0.9239,1.0,
+E14,llama3.2-3b,textfooler,695,0.8633,0.5374,306.7583,
+E15,qwen2.5-3b,deepwordbug_ada95,676,0.4645,0.9556,110.784,0.4038
+E15,qwen2.5-3b,deepwordbug_c3m,676,0.4675,0.9587,112.1317,0.392
+E15,qwen2.5-3b,textfooler_ada95,676,0.6746,0.9593,366.8876,0.6391
+E15,qwen2.5-3b,textfooler_c3m,676,0.6746,0.9668,370.9867,0.6391

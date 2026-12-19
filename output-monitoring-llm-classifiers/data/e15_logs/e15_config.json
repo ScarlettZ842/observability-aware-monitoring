@@ -1,0 +1,35 @@
+{
+  "query_budget": 2000,
+  "dtype": "float16",
+  "prompt": "v3_technology",
+  "mu": {
+    "0": [
+      0.9787,
+      0.9834,
+      0.9646,
+      0.9407
+    ],
+    "1": [
+      0.9757,
+      0.9786,
+      0.9635,
+      0.9347
+    ],
+    "2": [
+      0.9774,
+      0.9795,
+      0.9663,
+      0.9414
+    ]
+  },
+  "delta": 0.0,
+  "verbaliser_variants": [
+    "v1_plain",
+    "v2_described"
+  ],
+  "kappa_sweep": [
+    0.95
+  ],
+  "repro_agreement": 1.0,
+  "repro_max_abs_diff": 0.007201433181762695
+}

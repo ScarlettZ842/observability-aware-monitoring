@@ -1,0 +1,13 @@
+{
+  "model": "meta-llama/Llama-3.2-3B-Instruct",
+  "query_budget": 1000,
+  "dtype": "float16",
+  "prompt": "v3_technology",
+  "n_attacked": {
+    "0": 235,
+    "1": 226,
+    "2": 234
+  },
+  "repro_agreement": 1.0,
+  "repro_max_abs_diff": 0.07407975196838379
+}

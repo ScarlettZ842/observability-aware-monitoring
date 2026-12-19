@@ -1,0 +1,5 @@
+prior_shift_TV,worst_case_mean_conf,baseline_mean_conf,worst_case_drop
+0.02,0.9698,0.9709,0.0011
+0.075,0.9668,0.9709,0.0041
+0.1875,0.9606,0.9709,0.0103
+0.375,0.9572,0.9709,0.0137

@@ -1,0 +1,8 @@
+group,n,mean_maxp,frac_maxp<0.6
+benign (all),6700,0.971,0.018
+deepwordbug / failed,354,0.976,0.014
+deepwordbug / success,322,0.749,0.239
+injection / failed,372,0.945,0.022
+injection / success,304,0.926,0.069
+textfooler / failed,220,0.971,0.023
+textfooler / success,456,0.667,0.461

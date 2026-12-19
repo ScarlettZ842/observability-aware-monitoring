@@ -1,0 +1,6 @@
+{
+  "dataset": "mnist",
+  "ckpt": "checkpoint3(MNIST).pth",
+  "clean_acc": 0.987,
+  "clamp_only_acc_2022_artifact": 0.7907
+}

@@ -1,0 +1,9 @@
+attack,success,n,clean_conf,adv_conf,delta_mean,delta_CI_lo,delta_CI_hi,frac_conf_dropped_>0.2
+deepwordbug,False,354,0.9999,0.9755,-0.0244,-0.0323,-0.0163,0.048
+deepwordbug,True,322,0.9635,0.7493,-0.2142,-0.236,-0.1927,0.5497
+injection,False,372,0.9915,0.9452,-0.0463,-0.0576,-0.0361,0.0887
+injection,True,304,0.9717,0.9259,-0.0458,-0.0637,-0.0289,0.1382
+textfooler,False,220,1.0,0.9712,-0.0288,-0.0427,-0.0177,0.0591
+textfooler,True,456,0.9742,0.6675,-0.3067,-0.3238,-0.2892,0.7346
+SELECTION CHECK: benign clean-correct,,5051,0.9817,,,0.9797,0.9836,
+SELECTION CHECK: attacked articles before attack,,676,0.9826,,,0.9775,0.9874,

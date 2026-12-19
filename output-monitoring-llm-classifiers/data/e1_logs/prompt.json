@@ -1,0 +1,58 @@
+{
+  "variant": "v3_technology",
+  "selection": {
+    "v1_plain": {
+      "acc": 0.735,
+      "macro_recall": 0.7342107229076725,
+      "per_class_recall": [
+        0.825,
+        0.978,
+        0.979,
+        0.155
+      ],
+      "label_mass": 0.9339520335197449,
+      "label_ids": [
+        10134,
+        40979,
+        22727,
+        90692
+      ]
+    },
+    "v2_described": {
+      "acc": 0.7575,
+      "macro_recall": 0.7509053056217415,
+      "per_class_recall": [
+        0.947,
+        0.891,
+        0.825,
+        0.34
+      ],
+      "label_mass": 0.9996581077575684,
+      "label_ids": [
+        10134,
+        40979,
+        22727,
+        90692
+      ]
+    },
+    "v3_technology": {
+      "acc": 0.805,
+      "macro_recall": 0.7994900406552015,
+      "per_class_recall": [
+        0.956,
+        0.891,
+        0.814,
+        0.536
+      ],
+      "label_mass": 0.9981226921081543,
+      "label_ids": [
+        10134,
+        40979,
+        22727,
+        62407
+      ]
+    }
+  },
+  "n_train_samples": 400,
+  "model": "Qwen/Qwen2.5-3B-Instruct"
+}

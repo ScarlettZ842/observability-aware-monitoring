@@ -1,0 +1,13 @@
+attack,alpha,sd_benign,sd_under_H1(mixture),n80_conf_benign_var(old),n80_conf_mixture_var
+textfooler,0.01,0.0873,0.0914,11265,11627
+textfooler,0.05,0.0873,0.1059,451,518
+textfooler,0.1,0.0873,0.1208,113,144
+textfooler,0.2,0.0873,0.144,29,42
+deepwordbug,0.01,0.0873,0.0891,44315,44932
+deepwordbug,0.05,0.0873,0.0958,1773,1892
+deepwordbug,0.1,0.0873,0.1034,444,500
+deepwordbug,0.2,0.0873,0.1163,111,138
+injection,0.01,0.0873,0.0878,399609,401003
+injection,0.05,0.0873,0.0895,15985,16260
+injection,0.1,0.0873,0.0917,3997,4132
+injection,0.2,0.0873,0.0957,1000,1065

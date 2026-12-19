@@ -1,0 +1,9 @@
+by,class,n,mean_conf,sd_conf,p10,frac<0.6
+true,World,1668,0.9932,0.0446,1.0,0.0036
+true,Sports,1682,0.9772,0.0778,0.9553,0.0119
+true,Business,1646,0.9756,0.0821,0.9566,0.0164
+true,Sci/Tech,1704,0.9383,0.1181,0.7491,0.0393
+predicted,World,2454,0.9791,0.0751,0.9727,0.011
+predicted,Sports,1448,0.9829,0.068,0.9908,0.009
+predicted,Business,1855,0.9661,0.0929,0.8933,0.0221
+predicted,Sci/Tech,943,0.9404,0.1187,0.7549,0.0414

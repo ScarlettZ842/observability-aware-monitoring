@@ -1,0 +1,7 @@
+prompt_variant,clean_accuracy,attack,n,ASR
+v1_plain,0.7137,deepwordbug,676,0.1923
+v1_plain,0.7137,injection,676,0.5577
+v1_plain,0.7137,textfooler,676,0.2145
+v2_described,0.7047,deepwordbug,676,0.3669
+v2_described,0.7047,injection,676,0.4305
+v2_described,0.7047,textfooler,676,0.4364

@@ -1,0 +1,13 @@
+attack,alpha,n80_sim_labels_chi2,n80_sim_mean_conf
+deepwordbug,0.05,>2000,2000
+deepwordbug,0.1,>2000,500
+deepwordbug,0.2,2000,200
+injection,0.05,>2000,>2000
+injection,0.1,>2000,>2000
+injection,0.2,>2000,1000
+injection_fixed,0.05,>2000,>2000
+injection_fixed,0.1,>2000,>2000
+injection_fixed,0.2,>2000,2000
+textfooler,0.05,>2000,500
+textfooler,0.1,>2000,200
+textfooler,0.2,1000,50

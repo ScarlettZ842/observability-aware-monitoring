@@ -1,0 +1,8 @@
+{
+  "kappa": 0.9,
+  "query_budget": 2000,
+  "dtype": "float16",
+  "prompt": "v3_technology",
+  "repro_agreement": 1.0,
+  "repro_max_abs_diff": 0.007201433181762695
+}
